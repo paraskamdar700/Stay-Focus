@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">StayFocused</string>
+    <string name="accessibility_service_label">StayFocused App &amp; Shorts Blocker</string>
+    <string name="accessibility_service_description">Detects distracting apps, YouTube Shorts, Instagram Reels, and protects active strict schedules from being bypassed.</string>
+    <string name="device_admin_label">StayFocused Anti-Uninstall Lock</string>
+    <string name="device_admin_description">Prevents uninstalling StayFocused while Strict Mode or an active focus schedule is running.</string>
+</resources>
